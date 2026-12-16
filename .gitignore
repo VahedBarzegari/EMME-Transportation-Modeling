@@ -38,13 +38,18 @@ transit_lines_*.txt
 
 # JSON outputs and fitted model artifacts
 *.json
-!/Scripts/Specifications/sola.json
-!/Scripts/Specifications/transit_assignment.json
-!/Scripts/Specifications/transit_matrix_results.json
+!/01_Python_EMME_Multimodal_Modeling/Scripts/Specifications/sola.json
+!/01_Python_EMME_Multimodal_Modeling/Scripts/Specifications/transit_assignment.json
+!/01_Python_EMME_Multimodal_Modeling/Scripts/Specifications/transit_matrix_results.json
 README_Winnipeg*
 README_updated.md
 
-# Screenshots, portfolio documents, and archives
+# Screenshots, portfolio documents, recordings, and archives
+*.mp4
+*.mov
+*.m4v
+*.webm
+build_portfolio.py
 *.png
 *.jpg
 *.jpeg
@@ -58,6 +63,15 @@ README_updated.md
 *.tar
 *.gz
 *.7z
+
+# Published portfolio assets
+!/01_Python_EMME_Multimodal_Modeling/docs/Python_EMME_Multimodal_Modeling_Portfolio.pdf
+!/01_Python_EMME_Multimodal_Modeling/docs/images/portfolio-page-01.png
+!/01_Python_EMME_Multimodal_Modeling/docs/images/portfolio-page-02.png
+!/01_Python_EMME_Multimodal_Modeling/docs/images/portfolio-page-03.png
+!/02_Advanced_Multimodal_Assignment/docs/Advanced_Multimodal_Assignment_Portfolio.pdf
+!/02_Advanced_Multimodal_Assignment/docs/images/portfolio-page-02.png
+!/02_Advanced_Multimodal_Assignment/docs/images/portfolio-page-03.png
 
 # Local environments, secrets, and caches
 .env
